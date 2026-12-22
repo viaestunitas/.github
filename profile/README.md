@@ -37,7 +37,9 @@ A language made from two languages, consisting of a backend of C23 and a fronten
 ### 💜 VFL2 and VFL3
 A license that all of what Via est Unitas uses, which is legally similar to WTFPLv2 and CC0, however with a designated IP/DMCA clause to help with copyright protection. It's what Igata, Sakura, Anya and Tadashii are licensed as.
 
-> One ridiculous thing we joke about is a WASM-backend language with syntax that's all Spiderman quotes. Things such as ``I missed the part where that's my problem`` and ``Imma put some dirt in your eye`` being actual valid code. **This is a guaranteed possibility with what we are developing.** But we cannot do it alone, and that is why if you wish to help support us, our main donation method is right [here](https://buymeacoffee.com/viaestunitas), at Buy Me a Coffee.
+> One ridiculous thing we joke about is a WASM-backend language with syntax that's all Spiderman quotes. Things such as ``I missed the part where that's my problem`` and ``Imma put some dirt in your eye`` being actual valid code.
+>
+> A more business-oriented approach is you have 30 Spanish speaking developers and 20 English speaking ones. Instead of making all 50 speak English, the 30 Spanish coders could develop in Spanish, the 20 in English, and if they're developing inside of the same language on the inside, a Spanish speaker could debug an English speakers' code and vice versa, completely eliminating every language barrier in existence. **This is a guaranteed possibility with what we are developing.** But we cannot do it alone, and that is why if you wish to help support us, our main donation method is right [here](https://buymeacoffee.com/viaestunitas), at Buy Me a Coffee.
 
 ## Why are you challenging licenses that have millions of followers? 
 
