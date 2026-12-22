@@ -1,6 +1,6 @@
 Click on the following to go directly to the repositories.
 
-[❤️ Anya, DAW](https://github.com/viaestunitas/anya) | [💚 Igata, Game Engine](https://github.com/viaestunitas/igata) | [🩷 Sakura, Video Editor](https://github.com/viaestunitas/sakura) | [💜 VFL2, License](https://github.com/viaestunitas/license)
+[❤️ Anya, DAW](https://github.com/viaestunitas/anya) | [💚 Igata, Game Engine](https://github.com/viaestunitas/igata) | [🩷 Sakura, Video Editor](https://github.com/viaestunitas/sakura) | [💜 VFL2, License](https://github.com/viaestunitas/license) | [Wiki, FAQ, Discussions](https://github.com/viaestunitas/public)
 
 -----------------------------------------------------------------------------------------------
 ## Sup 🐱
