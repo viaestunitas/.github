@@ -1,6 +1,8 @@
 Click on the following to go directly to the repositories.
 
-[❤️ Anya, DAW](https://github.com/viaestunitas/anya) | [💚 Igata, Game Engine](https://github.com/viaestunitas/igata) | [🩷 Sakura, Video Editor](https://github.com/viaestunitas/sakura) | [💜 VFL2, License](https://github.com/viaestunitas/license) | [Wiki, FAQ, Discussions](https://github.com/viaestunitas/public)
+[❤️ Anya, DAW](https://github.com/viaestunitas/anya) | [💚 Igata, Game Engine](https://github.com/viaestunitas/igata) | [🩷 Sakura, Video Editor](https://github.com/viaestunitas/sakura) | [💜 VFL3, License](https://github.com/viaestunitas/license) | [Wiki, FAQ, Discussions](https://github.com/viaestunitas/public)
+
+#### WE CHANGED LICENSES!!! Please click ``VFL3, License`` and then click on ``LICENSE.txt`` if you would like VFL3.0, or if you still want to use VFL2.3, click on ``LICENSE.old`` instead.
 
 -----------------------------------------------------------------------------------------------
 ## Sup 🐱
